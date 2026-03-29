@@ -1,0 +1,31 @@
+text,category,priority
+My payment is not working,billing,high
+The app keeps crashing on mobile,technical,high
+Load times are very slow today,performance,medium
+I need help with my account,account,low
+System is down completely,technical,high
+Cannot login to my account,account,high
+The website is running slowly,performance,medium
+How do I reset my password,account,low
+Payment processing failed,billing,high
+Application crashed without warning,technical,high
+My page loads slowly,performance,medium
+Need to update billing information,billing,low
+Server is not responding,technical,high
+Performance issue during peak hours,performance,medium
+Transaction failed multiple times,billing,high
+App is running very slow,performance,medium
+Where is my invoice,billing,low
+Login page failed to load,technical,high
+Database connection lost,technical,high
+The website is slow today,performance,medium
+I cannot make payments,billing,high
+Create new account for team member,account,medium
+Response time is poor,performance,medium
+Cannot download files,technical,high
+How do I change my password,account,low
+Payment declined unexpectedly,billing,high
+Server timeout errors,technical,high
+Page is taking too long to load,performance,medium
+Lost access to my account,account,high
+System performance degradation,performance,medium
