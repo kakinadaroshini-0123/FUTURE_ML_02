@@ -2,7 +2,7 @@
 
 **Machine Learning Task 2 (2026) - Future Interns**
 
-## 📋 Project Overview
+##  Project Overview
 
 A simple ML system that automatically classifies support tickets into categories and assigns priority levels.
 
@@ -16,7 +16,7 @@ A simple ML system that automatically classifies support tickets into categories
 
 ---
 
-## 🛠️ Tools and Technologies Used
+##  Tools and Technologies Used
 
 - **Python 3.x** - Programming language
 - **Pandas** - Data handling
@@ -26,7 +26,7 @@ A simple ML system that automatically classifies support tickets into categories
 
 ---
 
-## ✨ Features Implemented
+##  Features Implemented
 
 1. **Text Preprocessing**
    - Convert to lowercase
@@ -51,7 +51,7 @@ A simple ML system that automatically classifies support tickets into categories
 
 ---
 
-## 📊 Output Explanation
+## Output Explanation
 
 When you run `python app.py`, the system generates:
 
@@ -67,7 +67,7 @@ When you run `python app.py`, the system generates:
 
 ---
 
-## 💼 Business Use Case
+## Business Use Case
 
 **Problem:** Support teams waste time manually categorizing and prioritizing tickets.
 
@@ -81,7 +81,7 @@ When you run `python app.py`, the system generates:
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 # Install dependencies
@@ -93,7 +93,7 @@ python app.py
 
 ---
 
-## 📁 Files
+## Files
 
 - `app.py` - Main Python script (8 steps)
 - `tickets.csv` - Sample support tickets dataset
